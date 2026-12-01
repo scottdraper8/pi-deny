@@ -6,7 +6,7 @@ shell commands.
 ## Install
 
 ```sh
-pi install npm:pi-deny
+pi install git:github.com/scottdraper8/pi-deny
 ```
 
 ## Policy source
