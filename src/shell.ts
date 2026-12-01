@@ -147,7 +147,7 @@ function deniedLiteral(token: string, cwd: string, policy: PolicyStore): ShellDe
     path: display,
     reason:
       `Advisory shell check blocked literal path ${display}. ` +
-      "Shell analysis is best-effort; use --agent-deny-shell off for an explicitly authorized command.",
+      "Shell analysis is best-effort; use --pi-deny-shell off for an explicitly authorized command.",
   };
 }
 

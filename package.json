@@ -1,7 +1,7 @@
 {
   "name": "pi-deny",
   "version": "0.1.0",
-  "description": "Repository path policy for Pi from .agent-deny, .gitignore, or safe defaults.",
+  "description": "Repository path policy for Pi from .pi-deny, .gitignore, or safe defaults.",
   "type": "module",
   "license": "AGPL-3.0-only",
   "repository": {
@@ -17,7 +17,7 @@
     "pi",
     "security",
     "permissions",
-    "agent-deny",
+    "path-policy",
     "gitignore"
   ],
   "files": [

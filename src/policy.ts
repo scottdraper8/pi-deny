@@ -8,7 +8,7 @@ import { decidePath, parsePatterns } from "./patterns.js";
 export interface LoadedPolicy {
   patterns: Pattern[];
   raw: string;
-  source: ".agent-deny" | ".gitignore" | "built-in defaults";
+  source: ".pi-deny" | ".gitignore" | "built-in defaults";
 }
 
 export interface FileDecision extends PathDecision {
@@ -28,10 +28,10 @@ export function findRepoRoot(cwd: string): string {
 }
 
 export function loadPolicy(repoRoot: string): LoadedPolicy {
-  const policyPath = join(repoRoot, ".agent-deny");
+  const policyPath = join(repoRoot, ".pi-deny");
   if (existsSync(policyPath)) {
     const raw = readFileSync(policyPath, "utf-8");
-    return { patterns: parsePatterns(raw), raw, source: ".agent-deny" };
+    return { patterns: parsePatterns(raw), raw, source: ".pi-deny" };
   }
 
   const gitignorePath = join(repoRoot, ".gitignore");

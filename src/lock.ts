@@ -4,7 +4,7 @@ import { basename, dirname, isAbsolute, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { commandIndex, lex, type Token } from "./shell.js";
 
-export const LOCKED_CONFIG_NAME = ".agent-deny";
+export const LOCKED_CONFIG_NAME = ".pi-deny";
 
 const UNICODE_SPACES = /[\u00A0\u2000-\u200A\u202F\u205F\u3000]/g;
 const WRITE_ANY_ARG = new Set([

@@ -13,7 +13,7 @@ pi install npm:pi-deny
 
 The first of these files that exists at the repository root is the complete policy:
 
-1. `.agent-deny`, including an empty file
+1. `.pi-deny`, including an empty file
 2. `.gitignore`
 3. Built-in defaults covering secrets, credentials, keys, dependency folders, and build output
 
@@ -27,7 +27,7 @@ reread at every tool call and added to the system prompt each turn.
 - `grep` and `find` calls are checked against the directory they search.
 - Shell inspection runs in `advisory` mode by default: commands with literal denied paths,
   redirects, and simple `cd` chains are blocked. `off` turns shell inspection off.
-- The repository-root `.agent-deny` is readable and locked against agent writes, including `@` and
+- The repository-root `.pi-deny` is readable and locked against agent writes, including `@` and
   `file://` paths, symlinked working directories, and shell writes through redirects, `tee`, `mv`,
   `cp`, `ln`, `rsync`, `sed -i`, `perl -i`, and `git rm`, `mv`, `checkout`, `restore`, `reset`, and
   `clean`.
@@ -39,11 +39,11 @@ inside an OS sandbox alongside this policy.
 
 | Command or flag                          | Effect                                         |
 | ---------------------------------------- | ---------------------------------------------- |
-| `/agent-deny` or `/agent-deny status`    | Shows the active source, rules, and shell mode |
-| `/agent-deny reload`                     | Rereads the policy                             |
-| `/agent-deny check PATH`                 | Shows the decision and matching rule for a path |
-| `/agent-deny mode advisory\|off`         | Sets the shell mode for the session            |
-| `--agent-deny-shell advisory\|off`       | Sets the shell mode at startup                 |
+| `/pi-deny` or `/pi-deny status`    | Shows the active source, rules, and shell mode |
+| `/pi-deny reload`                     | Rereads the policy                             |
+| `/pi-deny check PATH`                 | Shows the decision and matching rule for a path |
+| `/pi-deny mode advisory\|off`         | Sets the shell mode for the session            |
+| `--pi-deny-shell advisory\|off`       | Sets the shell mode at startup                 |
 
 ## Development
 
